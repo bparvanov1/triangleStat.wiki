@@ -1,6 +1,6 @@
 Welcome to the triangleStat wiki!
 
-Target: Create a useful data set from low level data claims insurance data.
+Target: Create a useful data set from low level claims insurance data.
 Input:
 two data sets: 
 1. for Payments development
